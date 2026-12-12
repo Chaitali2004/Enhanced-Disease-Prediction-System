@@ -230,6 +230,4 @@ Running the pipeline writes these files to the working directory:
 **Chaitali Jain**, B.Tech student, AI & Data Science
 Major Project
 
-## License
 
-MIT License © 2025 Chaitali Jain. See `LICENSE`.
